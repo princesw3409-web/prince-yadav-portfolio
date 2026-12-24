@@ -1,3 +1,4 @@
+
 {
   "name": "prince-yadav-portfolio",
   "version": "1.0.0",
@@ -5,6 +6,6 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "check": "node --check server.mjs && node --check js/data.js && node --check js/sequence.js && node --check js/main.js"
+    "build": "node --check server.mjs && node --check js/data.js && node --check js/sequence.js && node --check js/main.js"
   }
 }
